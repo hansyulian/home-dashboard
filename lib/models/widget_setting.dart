@@ -106,7 +106,7 @@ class CoinTrackerWidgetSetting extends WidgetSetting {
 
   @override
   String get type => 'coinTracker';
-  String get driver => _driver ?? 'coinMarketCapWidget';
+  String get driver => _driver ?? '';
 
   double get size => _size ?? 1.0;
 
@@ -123,7 +123,7 @@ class CoinTrackerWidgetSetting extends WidgetSetting {
     String? driver = json['driver'];
     return CoinTrackerWidgetSetting(
       coinSymbols,
-      driver: driver ?? 'coinMarketCapWidget',
+      driver: driver ?? '',
       apiKey: apiKey,
       refreshInSecond: refreshInSecond,
       size: size,

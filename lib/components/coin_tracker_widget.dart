@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:home_dashboard/models/coin_market_cap_widget_data.dart';
 import 'package:home_dashboard/models/coin_tracker_data.dart';
 import 'package:home_dashboard/models/widget_setting.dart';
 import 'package:home_dashboard/modules/coin_tracker_driver.dart';
@@ -113,7 +112,7 @@ class CoinTrackerState extends State<CoinTrackerWidget> {
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Image.network(
-                            'https://s2.coinmarketcap.com/static/img/coins/64x64/${coinData.id}.png',
+                            'https://assets.coincap.io/assets/icons/${coinData.symbol.toLowerCase()}@2x.png',
                             height: scaledSize,
                             width: scaledSize,
                           ),
@@ -163,7 +162,7 @@ class SatoshiText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (coinData.id == btcCoinId) {
+    if (coinData.symbol == 'BTC') {
       return Container();
     }
     var satoshi = coinData.priceBTC * 100000000;

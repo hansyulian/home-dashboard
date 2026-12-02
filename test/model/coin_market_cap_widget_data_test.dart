@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:home_dashboard/models/coin_market_cap_widget_data.dart';
+import 'package:home_dashboard/models/coin_api_data/coin_market_cap_widget_data.dart';
 
 void main() {
   test('CoinMarketCapWidgetData.fromJsonResponse parses JSON correctly', () {

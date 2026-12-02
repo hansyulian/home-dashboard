@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:home_dashboard/models/coin_market_cap_widget_data.dart';
+import 'package:home_dashboard/models/coin_api_data/coin_market_cap_widget_data.dart';
 import 'package:home_dashboard/models/coin_tracker_data.dart';
 import 'package:home_dashboard/modules/coin_tracker_driver_base.dart';
 import 'package:home_dashboard/utils/print_debug.dart';
